@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Us - Thynk Unlimited</title>
+
+    <!-- خط احترافي -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- أيقونات FontAwesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box}
+
+        body{
+            font-family:"Poppins",sans-serif;
+            background:#050608;
+            min-height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+        }
+
+        .contact-card{
+            background:#0f1113;
+            color:#fff;
+            width:430px;
+            padding:45px 40px 35px;
+            border-radius:14px;
+            position:relative;
+            overflow:hidden;
+            box-shadow:0 0 60px rgba(255,204,0,0.08);
+            transition:.3s;
+        }
+
+        .contact-card:hover{
+            transform:scale(1.015);
+            box-shadow:0 0 80px rgba(255,204,0,0.14);
+        }
+
+        .contact-card::after{
+            content:"";
+            position:absolute;
+            left:0;bottom:0;
+            width:40%;height:10px;
+            background:#ffcc00;
+        }
+
+        .brand-row{
+            display:flex;justify-content:space-between;align-items:center;
+            margin-bottom:20px;
+            font-size:14px;font-weight:600;color:#ffdf53;
+        }
+
+        .logo-circle{
+            width:30px;height:30px;border-radius:50%;
+            border:2px solid #fff;
+            display:flex;align-items:center;justify-content:center;
+        }
+
+        h1{font-size:42px;font-weight:700;margin-bottom:6px;}
+        .subtitle{font-size:14px;color:#ffda54;margin-bottom:28px;}
+
+        .contact-item{
+            display:flex;align-items:center;
+            margin-bottom:14px;
+            border-radius:9px;
+            overflow:hidden;
+            transition:.25s;
+        }
+
+        .icon-box{
+            width:74px;height:66px;
+            display:flex;align-items:center;justify-content:center;
+            font-size:22px;
+        }
+
+        .yellow{background:#ffcc00;color:#000;font-weight:600;}
+        .dark{background:#fff;color:#000;font-weight:500;}
+
+        .text-box{
+            flex:1;font-size:14px;padding:16px 20px;
+            display:flex;align-items:center;
+            text-transform:uppercase;
+        }
+
+        .text-box a{text-decoration:none;color:inherit;font-weight:600;}
+        .contact-item:hover{transform:scale(1.02);filter:brightness(1.07);}
+
+        .bottom-row{
+            margin-top:28px;
+            display:flex;justify-content:space-between;align-items:center;
+            opacity:.85;font-size:13px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="contact-card">
+
+    <div class="brand-row">
+        <div>Thynk Unlimited</div>
+        <div class="logo-circle"><i class="fa-solid fa-s"></i></div>
+    </div>
+
+    <h1>Contact Us</h1>
+    <div class="subtitle">Don't hesitate to ask everything about us!</div>
+
+    <!-- 1️⃣ WhatsApp -->
+    <div class="contact-item">
+        <div class="icon-box yellow"><i class="fa-brands fa-whatsapp"></i></div>
+        <div class="text-box yellow">
+            <a href="https://wa.me/212663154333?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%88%D8%B3%D9%87%D9%84%D8%A7%D9%8B%21%20%D9%86%D9%88%D8%B1%D8%AA%D9%86%D8%A7%20%F0%9F%91%8B%0A%D9%86%D9%82%D8%AF%D9%85%20%D8%A3%D9%84%D8%B9%D8%A7%D8%A8%20%D8%B3%D8%AA%D9%8A%D9%85%20%D8%A3%D8%B5%D9%84%D9%8A%D8%A9%20%D8%A8%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1%20%D9%85%D8%AE%D9%81%D8%B6%D8%A9%20%D9%85%D8%B9%20%D8%AA%D9%81%D8%B9%D9%8A%D9%84%20%D9%81%D9%88%D8%B1%D9%8A%20%D9%88%D8%AF%D8%B9%D9%85%2024/7.%20%D8%A7%D9%83%D8%AA%D8%A8%20%D8%A7%D8%B3%D9%85%20%D8%A7%D9%84%D9%84%D8%B9%D8%A8%D8%A9%20%D8%A3%D9%88%20%D9%85%D9%8A%D8%B2%D8%A7%D9%86%D9%8A%D8%AA%D9%83%20%D9%88%D9%86%D8%B1%D8%B4%D8%AD%20%D9%84%D9%83%20%D8%A3%D9%81%D8%B6%D9%84%20%D8%B9%D8%B1%D8%B6."
+               target="_blank">WHATSAPP CHAT</a>
+        </div>
+    </div>
+
+    <!-- 2️⃣ Email Clickable -->
+    <div class="contact-item">
+        <div class="icon-box dark"><i class="fa-regular fa-envelope"></i></div>
+        <div class="text-box dark">
+            <a href="mailto:HELLO@REALLYGREATSITE.COM">khalidkarroum3@gmail.com</a>
+        </div>
+    </div>
+
+    <!-- 3️⃣ Google Drive بدل الموقع -->
+    <div class="contact-item">
+        <div class="icon-box dark"><i class="fa-brands fa-google-drive"></i></div>
+        <div class="text-box dark">
+            <a href="https://drive.google.com/drive/folders/1rUy3OxPZSLG51j1GcaC83ubaSzGwZMNy?usp=drive_link" target="_blank">
+                GOOGLE DRIVE PORTFOLIO
+            </a>
+        </div>
+    </div>
+
+    <!-- 4️⃣ TikTok -->
+    <div class="contact-item">
+        <div class="icon-box yellow"><i class="fa-brands fa-tiktok"></i></div>
+        <div class="text-box yellow">
+            <a href="https://www.tiktok.com/@abdelilah.s0
+" target="_blank">TikTok Profile</a>
+        </div>
+    </div>
+
+    <div class="bottom-row">
+        <span><i class="fa-solid fa-arrow-right-long"></i></span>
+        <span>khalidkarroum3@gmail.com</span>
+    </div>
+
+</div>
+
+</body>
+</html>
